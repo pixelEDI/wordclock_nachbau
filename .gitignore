@@ -1,0 +1,11 @@
+# Lokale WLAN-Zugangsdaten
+/src/secret.h
+
+# PlatformIO-Builddateien
+.pio/
+
+# Lokale Editor- und Betriebssystemdateien
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
